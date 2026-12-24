@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 
 // components
-import WorkoutDetails from '../components/WorkoutDetails'
 import CardDetails from '../components/CardDetails'
 
 const Home = () => {
